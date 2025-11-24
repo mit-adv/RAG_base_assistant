@@ -1,6 +1,6 @@
-# web_development
+# RAG base assistant
 
-This folder contains the web development workspace for the Audio_Ass project: a Python backend, a Vite + React TypeScript frontend, a local knowledge base used for retrieval, and supporting utilities.
+This folder contains the RAG base assistant project: a Python backend, a Vite + React TypeScript frontend, a local knowledge base used for retrieval, and supporting utilities.
 ## Features
 
 - 🎤 **Speech-to-Text**: Transcribes audio using OpenAI Whisper
